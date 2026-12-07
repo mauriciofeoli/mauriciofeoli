@@ -15,11 +15,14 @@ Currently building my path toward SDET.
 
 ## Stack
 
-<div align="center">
-
-Cypress | Playwright | Appium | Postman | Pytest | k6 | JMeter | JavaScript | Python | Git | GitHub | GitLab | Docker | GitHub Actions | Jenkins | Bitbucket | RabbitMQ | Apigee | Swagger | Jira | SoapUI | PactumJS | Zephyr | ALM | Octane | WCAG | Scrum | Kanban
-
-</div>
+* **Languages:** JavaScript, Python
+* **Test Automation:** Cypress, Playwright, Appium, Pytest
+* **API & Contract Testing:** Postman, SoapUI, Swagger, PactumJS
+* **Performance:** k6, JMeter
+* **CI/CD & DevOps:** Git, GitHub, GitHub Actions, GitLab, Bitbucket, Jenkins, Docker
+* **Integration & Messaging:** Apigee, RabbitMQ
+* **Test Management:** Jira, Zephyr, ALM, Octane
+* **Accessibility:** WCAG
 
 <div align="center">
 
