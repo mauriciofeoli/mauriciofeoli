@@ -20,7 +20,7 @@ Currently building my path toward SDET.
 * **API & Contract Testing:** Postman, SoapUI, Swagger, PactumJS
 * **Performance:** k6, JMeter
 * **CI/CD & DevOps:** Git, GitHub, GitHub Actions, GitLab, Bitbucket, Jenkins, Docker
-* **Integration & Messaging:** Apigee, RabbitMQ
+* **Integration & Messaging:** Apigee, RabbitMQ, n8n
 * **Test Management:** Jira, Zephyr, ALM, Octane
 * **Accessibility:** WCAG
 
