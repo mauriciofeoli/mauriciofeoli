@@ -17,10 +17,11 @@ Currently building my path toward SDET.
 
 * **Languages:** JavaScript, Python
 * **Test Automation:** Cypress, Playwright, Appium, Pytest
+* **Workflow Automation:** n8n
 * **API & Contract Testing:** Postman, SoapUI, Swagger, PactumJS
 * **Performance:** k6, JMeter
 * **CI/CD & DevOps:** Git, GitHub, GitHub Actions, GitLab, Bitbucket, Jenkins, Docker
-* **Integration & Messaging:** Apigee, RabbitMQ, n8n
+* **Integration & Messaging:** Apigee, RabbitMQ
 * **Test Management:** Jira, Zephyr, ALM, Octane
 * **Accessibility:** WCAG
 
